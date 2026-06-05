@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Tic Tac Toe</title>
+</head>
+
+<body>
+    <main>
+        <h1>Tic tac toe</h1>
+        <div class="status-bar">
+            <p id="statusText">Turno actual: X</p>
+        </div>
+        <div class="container">
+            <div class="board" role="grid" aria-label="Tablero de Tic Tac Toe">
+                <button type="button" class="cell" data-cell="0" aria-label="Celda 1"></button>
+                <button type="button" class="cell" data-cell="1" aria-label="Celda 2"></button>
+                <button type="button" class="cell" data-cell="2" aria-label="Celda 3"></button>
+                <button type="button" class="cell" data-cell="3" aria-label="Celda 4"></button>
+                <button type="button" class="cell" data-cell="4" aria-label="Celda 5"></button>
+                <button type="button" class="cell" data-cell="5" aria-label="Celda 6"></button>
+                <button type="button" class="cell" data-cell="6" aria-label="Celda 7"></button>
+                <button type="button" class="cell" data-cell="7" aria-label="Celda 8"></button>
+                <button type="button" class="cell" data-cell="8" aria-label="Celda 9"></button>
+            </div>
+        </div>
+        <button type="button" id="resetButton" class="reset-button">Reiniciar</button>
+    </main>
+
+    <script src="js/game.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
